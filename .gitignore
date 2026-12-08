@@ -1,0 +1,34 @@
+# Byte-kompilert Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtuelle miljøer
+.venv/
+venv/
+env/
+ENV/
+
+# Test og verktøy
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Bygg og pakking
+build/
+dist/
+*.egg-info/
+
+# Hemmeligheter og lokale innstillinger
+.env
+.env.*
+*.pem
+*.key
+
+# Editor og OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
